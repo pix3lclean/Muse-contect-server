@@ -1,6 +1,6 @@
 # Muse Context Saver
 
-Versión adaptada **solo para Muse** de ahorro de contexto/créditos, creada por Muse para Angel.
+Versión adaptada **solo para Muse** de ahorro de contexto/créditos, creada por Muse.
 
 Inspirada en las ideas de disciplina de contexto tipo token-saver, pero reescrita para Muse: skills en `~/workspace/custom-skills`, memoria compacta, lecturas por fragmento y auditoría local de cuánto contexto cargan las skills.
 
